@@ -1,11 +1,8 @@
 // Handle the registration form submission
-document.getElementById("registerForm").addEventListener("submit", async (e) => {
-    e.preventDefault();
-
-    const name = document.getElementById("register-name").value.trim();
-    const email = document.getElementById("register-email").value.trim();
-    const password = document.getElementById("register-password").value.trim();
-    const passwordConfirm = document.getElementById("register-password-confirm").value.trim();
+const name = document.getElementById("register-name").value.trim() || null;
+const email = document.getElementById("register-email").value.trim() || null;
+const password = document.getElementById("register-password").value.trim() || null;
+const passwordConfirm = document.getElementById("register-password-confirm").value.trim() || null;
 
     if (password !== passwordConfirm) {
         alert("Passwords do not match.");
